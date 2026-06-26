@@ -1,0 +1,10 @@
+# Build output
+WakeyWake.app/
+dist/
+
+# Generated app icon (recreated by make_icon.swift via build.sh / package.sh)
+AppIcon.icns
+AppIcon.iconset/
+
+# macOS
+.DS_Store
